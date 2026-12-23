@@ -1,19 +1,20 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=140§ion=header&text=Hello.%20I'm%20Shifa.&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=CS%20Undergrad%20%7C%20Developer%20%7C%20Graphic%20Designer&descAlignY=72&descSize=16" width="100%" />
+<!-- RETRO OS HERO WINDOW -->
+<img src="assets/hero.svg" width="100%" alt="Hello. I'm Shifa." />
 
-<!-- QUICK LINKS (Retro Flat Badges) -->
 <br />
+
+<!-- QUICK LINKS -->
 <p align="center">
   <a href="#-projects">
     <img src="https://img.shields.io/badge/Projects-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Projects" />
   </a>
-  <a href="#-tech-stack">
-    <img src="https://img.shields.io/badge/Tech_Stack-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Tech Stack" />
+  <a href="#-skills">
+    <img src="https://img.shields.io/badge/Skills-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Skills" />
   </a>
-  <a href="https://madebyshifaa.gumroad.com">
-    <img src="https://img.shields.io/badge/Design_Shop-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Design Shop" />
+  <a href="mailto:shifashihab.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Contact-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Contact" />
   </a>
 </p>
 
@@ -22,32 +23,50 @@
 ---
 
 ### 📂 About Me
-- 🎓 Final-year B.Tech Computer Science & Engineering student
-- 💻 Building apps across **Flutter/Dart**, **Python**, **React**, and **Supabase**
-- 🎨 Creating gritty halftone, risograph, and analogue-inspired posters & digital art
+- CS student and graphic designer.
+- Building software, tinkering with ideas, and designing visuals on the side.
 
 ---
 
-### 🛠️ Tech Stack
-<p align="left">
+### 🛠️ Skills
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-000000?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+**Frameworks & Web**
+<p>
+  <img src="https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+</p>
+
+**Tools & Core CS**
+<p>
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" />
+  <img src="https://img.shields.io/badge/DSA-e5e5e5?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/OOP-e5e5e5?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/DBMS-e5e5e5?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/Computer_Networks-e5e5e5?style=for-the-badge&logoColor=black" />
 </p>
 
 ---
 
 ### 🖥️ Projects
 <!-- REPO-CARDS:START -->
-<p align="center">
-  <a href="https://github.com/ShifaShihab/spendlens-backend"><img src="assets/cards/spendlens-backend.svg" width="48%" alt="spendlens-backend" /></a>
-  <a href="https://github.com/ShifaShihab/TraceLock"><img src="assets/cards/TraceLock.svg" width="48%" alt="TraceLock" /></a>
-  <a href="https://github.com/ShifaShihab/Portfolio"><img src="assets/cards/Portfolio.svg" width="48%" alt="Portfolio" /></a>
-  <a href="https://github.com/ShifaShihab/FindIt"><img src="assets/cards/FindIt.svg" width="48%" alt="FindIt" /></a>
-  <a href="https://github.com/ShifaShihab/Shn_next.js"><img src="assets/cards/Shn_next.js.svg" width="48%" alt="Shn_next.js" /></a>
-  <a href="https://github.com/ShifaShihab/Bingelist"><img src="assets/cards/Bingelist.svg" width="48%" alt="Bingelist" /></a>
-</p>
 <!-- REPO-CARDS:END -->
