@@ -7,16 +7,53 @@ USERNAME = "ShifaShihab"
 OUTPUT_DIR = "assets/cards"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-# Fetch your latest non-fork public repos (excluding the profile repo itself)
-url = f"https://api.github.com/users/{USERNAME}/repos?sort=updated&per_page=100"
-req = urllib.request.Request(url, headers={"User-Agent": "GitHub-Actions-Retro-Cards"})
+token = os.environ.get("GITHUB_TOKEN")
+
+query = """
+{
+  user(login: "%s") {
+    pinnedItems(first: 6, types: REPOSITORY) {
+      nodes {
+        ... on Repository {
+          name
+          description
+          url
+          primaryLanguage {
+            name
+          }
+        }
+      }
+    }
+  }
+}
+""" % USERNAME
+
+req = urllib.request.Request(
+    "https://api.github.com/graphql",
+    data=json.dumps({"query": query}).encode("utf-8"),
+    headers={
+        "Authorization": f"Bearer {token}",
+        "Content-Type": "application/json",
+        "User-Agent": "GitHub-Actions-Retro-Cards",
+    },
+    method="POST",
+)
+
 with urllib.request.urlopen(req) as resp:
-    repos = json.loads(resp.read().decode())
+    data = json.loads(resp.read().decode())
+
+nodes = data["data"]["user"]["pinnedItems"]["nodes"]
 
 repos = [
-    r for r in repos
-    if not r["fork"] and r["name"].lower() != USERNAME.lower()
+    {
+        "name": r["name"],
+        "description": r["description"],
+        "html_url": r["url"],
+        "language": r["primaryLanguage"]["name"] if r["primaryLanguage"] else "Project",
+    }
+    for r in nodes
 ]
+
 
 def make_svg(repo):
     name = html.escape(repo["name"])
