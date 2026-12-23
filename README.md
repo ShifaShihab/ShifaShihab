@@ -74,6 +74,6 @@
   <a href="https://github.com/ShifaShihab/EndoTrack"><img src="assets/cards/EndoTrack.svg" width="48%" alt="EndoTrack" /></a>
   <a href="https://github.com/ShifaShihab/FindIt"><img src="assets/cards/FindIt.svg" width="48%" alt="FindIt" /></a>
   <a href="https://github.com/ShifaShihab/TraceLock"><img src="assets/cards/TraceLock.svg" width="48%" alt="TraceLock" /></a>
-  <a href="https://github.com/ShifaShihab/spendlens-backend"><img src="assets/cards/spendlens-backend.svg" width="48%" alt="spendlens-backend" /></a>
+  <a href="https://github.com/ShifaShihab/SpendLens"><img src="assets/cards/SpendLens.svg" width="48%" alt="SpendLens" /></a>
 </p>
 <!-- REPO-CARDS:END -->
