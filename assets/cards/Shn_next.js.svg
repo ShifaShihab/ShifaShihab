@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170">
+  <defs>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d0d0d0"/>
+    </pattern>
+  </defs>
+  <!-- Hard retro drop shadow -->
+  <rect x="6" y="6" width="410" height="160" fill="#000000"/>
+  <!-- Main window body -->
+  <rect x="0" y="0" width="410" height="160" fill="#ffffff" stroke="#000000" stroke-width="2.5"/>
+  <!-- Top OS title bar -->
+  <rect x="0" y="0" width="410" height="28" fill="#e5e5e5" stroke="#000000" stroke-width="2.5"/>
+  <circle cx="16" cy="14" r="4" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <circle cx="30" cy="14" r="4" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="205" y="18" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">Shn_next.js.repo</text>
+  <!-- Subtle halftone strip -->
+  <rect x="1.5" y="29.5" width="407" height="18" fill="url(#dots)"/>
+  <!-- Repo Title -->
+  <text x="18" y="72" font-family="sans-serif" font-size="20" font-weight="bold" fill="#000000">Shn_next.js</text>
+  <!-- Description -->
+  <text x="18" y="96" font-family="monospace" font-size="11.5" fill="#222222">No description added yet.</text>
+  <text x="18" y="114" font-family="monospace" font-size="11.5" fill="#222222"></text>
+  <!-- Retro button + language tag -->
+  <rect x="18" y="128" width="96" height="22" fill="#d9d9d9" stroke="#000000" stroke-width="2"/>
+  <text x="66" y="143" font-family="sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000000">View repo</text>
+  <text x="392" y="143" font-family="monospace" font-size="11" text-anchor="end" fill="#444444">[TypeScript]</text>
+</svg>
