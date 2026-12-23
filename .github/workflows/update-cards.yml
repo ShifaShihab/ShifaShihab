@@ -19,6 +19,8 @@ jobs:
           python-version: "3.11"
 
       - name: Generate SVG cards & update README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_cards.py
 
       - name: Commit & push changes
