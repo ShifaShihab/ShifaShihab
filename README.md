@@ -23,8 +23,9 @@
 ---
 
 ### 📂 About Me
-- CS student and graphic designer.
-- Building software, tinkering with ideas, and designing visuals on the side.
+- Computer science undergrad & graphic designer.
+- Making things that work well under the hood and look sharp on the screen.
+
 
 ---
 
