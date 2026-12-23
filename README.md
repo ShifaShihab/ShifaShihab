@@ -71,11 +71,8 @@
 ### 🖥️ Projects
 <!-- REPO-CARDS:START -->
 <p align="center">
+  <a href="https://github.com/ShifaShihab/EndoTrack"><img src="assets/cards/EndoTrack.svg" width="48%" alt="EndoTrack" /></a>
   <a href="https://github.com/ShifaShihab/FindIt"><img src="assets/cards/FindIt.svg" width="48%" alt="FindIt" /></a>
   <a href="https://github.com/ShifaShihab/TraceLock"><img src="assets/cards/TraceLock.svg" width="48%" alt="TraceLock" /></a>
-  <a href="https://github.com/ShifaShihab/spendlens-backend"><img src="assets/cards/spendlens-backend.svg" width="48%" alt="spendlens-backend" /></a>
-  <a href="https://github.com/ShifaShihab/Portfolio"><img src="assets/cards/Portfolio.svg" width="48%" alt="Portfolio" /></a>
-  <a href="https://github.com/ShifaShihab/Shn_next.js"><img src="assets/cards/Shn_next.js.svg" width="48%" alt="Shn_next.js" /></a>
-  <a href="https://github.com/ShifaShihab/Bingelist"><img src="assets/cards/Bingelist.svg" width="48%" alt="Bingelist" /></a>
 </p>
 <!-- REPO-CARDS:END -->
