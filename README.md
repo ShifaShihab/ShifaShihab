@@ -8,19 +8,13 @@
 <!-- QUICK LINKS -->
 <!-- QUICK LINKS -->
 <p align="center">
-  <a href="https://shifashihab.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Portfolio" />
-  </a>
-  <a href="https://shifashihab.vercel.app/#projects">
-    <img src="https://img.shields.io/badge/Projects-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Projects" />
-  </a>
-  <a href="https://shifashihab.vercel.app/#skills">
-    <img src="https://img.shields.io/badge/Skills-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Skills" />
-  </a>
-  <a href="mailto:shifashihab.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Contact-shifashihab.dev@gmail.com-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Contact" />
-  </a>
+  <a href="https://shifashihab.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Portfolio" /></a>
+  <a href="https://shifashihab.vercel.app/#projects"><img src="https://img.shields.io/badge/Projects-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Projects" /></a>
+  <a href="https://shifashihab.vercel.app/#stack"><img src="https://img.shields.io/badge/Stack-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Stack" /></a>
+  <a href="mailto:shifashihab.dev@gmail.com"><img src="https://img.shields.io/badge/Contact-↗-e5e5e5?style=for-the-badge&labelColor=000000&color=e5e5e5" alt="Contact" /></a>
 </p>
+
+
 
 
 </div>
